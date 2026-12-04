@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dagen": {
+      "type": "http",
+      "url": "https://dagen.life/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_DAGEN_TOKEN"
+      }
+    }
+  }
+}

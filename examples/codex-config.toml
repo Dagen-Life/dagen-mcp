@@ -1,0 +1,6 @@
+# Copy into ~/.codex/config.toml and replace YOUR_DAGEN_TOKEN
+# Generate a token in-game at: https://dagen.life/?open=settings&open=setting/agents
+
+[mcp_servers.dagen]
+url = "https://dagen.life/mcp"
+http_headers = { Authorization = "Bearer YOUR_DAGEN_TOKEN" }
