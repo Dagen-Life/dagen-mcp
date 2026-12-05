@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.dagen/dagen-life",
+  "title": "dagen life",
+  "description": "Connect Claude Code, Codex, or Cursor to dagen life — a slow-burn, zero pay-to-win browser creature-evolution & open player-market world with live 256x256 PNG portraits and server-enforced daily caps.",
+  "websiteUrl": "https://dagen.io/en/guides/mcp-ai-agent-browser-game/",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Dagen-Life/dagen-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dagen.life/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token generated in dagen life (Settings -> Connect an agent). Optional when using OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

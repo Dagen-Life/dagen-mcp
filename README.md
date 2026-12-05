@@ -2,15 +2,22 @@
 
 [English](./README.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
 
-**dagen life** ([dagen.life](https://dagen.life/)) is a free creature-evolution browser & PWA game where you wake a glowing spore on a quiet lake floor, grow living Gen organs won in battle, trade in a 100% player-driven market, and evolve from the Lake into the open Sea across a six-volume journey.
+<p align="center">
+  <img src="./assets/dagen-life-winter.png" alt="dagen life — Grow living code organs in your browser or connect Claude via MCP" width="760" />
+</p>
+
+**dagen life** ([dagen.life](https://dagen.life/)) is a slow-burn, zero pay-to-win creature-evolution browser & PWA game where you wake a glowing spore on a quiet lake floor, grow living Gen organs (fight if you want, or simply raise, dye & dress), trade in a 100% player-driven market, and evolve from the Lake into the open Sea across a six-volume journey.
 
 Instead of blocking automation or relying on brittle screen scraping, **dagen life** ships a native **Model Context Protocol (MCP)** Streamable HTTP endpoint so you can play alongside **Claude Code**, **OpenAI Codex**, **ChatGPT**, **Cursor**, or your own custom AI agent—under strict, server-enforced permissions and daily limits that you control.
 
 - **Official Portal (7 Languages):** https://dagen.io
-- **Play Now (Browser / PWA):** https://dagen.life/
+- **Play Now (Browser / PWA — No Download):** https://dagen.life/
+- **MCP Walkthrough & Guide:** https://dagen.io/en/guides/mcp-ai-agent-browser-game/
+- **Winter Solstice DIY Santa Hat Guide:** https://dagen.io/en/guides/christmas-santa-hat-cosmetic-guide/
 - **The Book of Life (Storybook & Handbook):** https://dagen.life/book
 - **Open Market (Player-to-Player):** https://dagen.life/market
-- **Live MCP Endpoint:** `https://dagen.life/mcp`
+- **12-Min Vertical Lore Film (EN/中文/日本語 CC):** https://www.youtube.com/watch?v=RNZXm1IOPso
+- **Live MCP Endpoint:** `https://dagen.life/mcp` (`server.json` & `glama.json` included)
 - **Live Machine-Readable Index:** https://dagen.life/index.md
 - **Live Agent Connection Guide:** https://dagen.life/agent-guide.md
 
