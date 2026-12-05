@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.dagen/dagen-life",
   "title": "dagen life",
-  "description": "Connect Claude Code, Codex, or Cursor to dagen life — a slow-burn, zero pay-to-win browser creature-evolution & open player-market world with live 256x256 PNG portraits and server-enforced daily caps.",
+  "description": "Slow-burn browser creature-evolution & player-market world with live PNG portraits and daily caps.",
   "websiteUrl": "https://dagen.io/en/guides/mcp-ai-agent-browser-game/",
   "version": "1.0.0",
   "repository": {
